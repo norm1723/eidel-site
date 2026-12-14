@@ -6,7 +6,7 @@ Eidel est éditée en France par Norman Sabbah, entrepreneur individuel. Site : 
 
 ## Ce que fait Eidel
 
-- Noter en un geste : tétée (sein, durée), biberon, tire-lait, repas et purées, sommeil et siestes, couches (pipi, caca), médicaments, bain, rendez-vous médicaux.
+- Noter en un geste : tétée (sein, durée), biberon, tire-lait, repas et purées, sommeil et siestes, couches (pipi, caca), médicaments, rendez-vous médicaux.
 - Noter en une phrase, écrite ou dictée (« elle a bu 120 ml »), avec vérification avant d'enregistrer.
 - Le Chat : poser des questions sur les données notées (« à quelle heure la dernière tétée ? », « qui a donné le biberon ? », « et hier ? »), noter, corriger ou annuler en une phrase.
 - Planning du jour : temps d'éveil, sieste probable et coucher habituel calculés d'après les journées de l'enfant, coucher visé et rappel. Repères tirés de ses habitudes, pas des conseils médicaux.
