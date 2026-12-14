@@ -1,0 +1,43 @@
+# Eidel
+
+> Eidel est une application française de suivi de bébé, à partager entre parents, nounou et grands-parents. On y note en un geste les tétées, biberons, repas, sommeil, couches, médicaments, la croissance et les premières fois ; tout le monde voit le même carnet en direct. Application web (navigateur du téléphone, installable sur l'écran d'accueil, fonctionne sans réseau), sans publicité, données de suivi hébergées en France.
+
+Eidel est éditée en France par Norman Sabbah, entrepreneur individuel. Site : https://www.eidel.app — application : https://eidel.app — contact : contact@eidel.app.
+
+## Ce que fait Eidel
+
+- Noter en un geste : tétée (sein, durée), biberon, tire-lait, repas et purées, sommeil et siestes, couches (pipi, caca), médicaments, bain, rendez-vous médicaux.
+- Noter en une phrase, écrite ou dictée (« elle a bu 120 ml »), avec vérification avant d'enregistrer.
+- Le Chat : poser des questions sur les données notées (« à quelle heure la dernière tétée ? », « qui a donné le biberon ? », « et hier ? »), noter, corriger ou annuler en une phrase.
+- Planning du jour : temps d'éveil, sieste probable et coucher habituel calculés d'après les journées de l'enfant, coucher visé et rappel. Repères tirés de ses habitudes, pas des conseils médicaux.
+- Partage en famille : rôles Parent et Aidant (nounou, grands-parents) qui notent ; proches en lecture seule, sans limite ; tous les enfants de la famille.
+- Premières fois : premier sourire, premiers pas… avec photo ou vidéo, sur une fresque, sans comparaison ni âge « normal ».
+- Tendances, croissance (courbes de l'OMS), rappels, synthèse à montrer au pédiatre.
+- Import de l'historique depuis certaines autres applications de suivi de bébé (fonction en bêta).
+
+## Formules et prix
+
+- Individuelle : 6,90 € par mois ou 69,90 € par an (1 Parent qui note, proches en lecture seule, tous les enfants).
+- Famille : 9,90 € par mois ou 89,90 € par an (2 Parents et 2 Aidants qui notent, proches en lecture seule, tous les enfants).
+- TVA non applicable, art. 293 B du CGI.
+- 7 jours d'essai gratuit pour toute la famille, en formule Famille. Résiliable depuis l'application.
+
+## Ce qu'Eidel n'est pas
+
+Eidel est un carnet de suivi, pas un dispositif médical : elle ne donne ni diagnostic ni conseil médical. En cas d'urgence, appeler le 15 ou le 112.
+
+## Pages
+
+- [Accueil : présentation, formules et questions fréquentes](https://www.eidel.app/)
+- [Créer un compte](https://eidel.app/inscription)
+- [Blog](https://www.eidel.app/blog/)
+- [Eidel est ouverte (14 décembre 2026)](https://www.eidel.app/blog/eidel-est-ouverte/)
+- [Conditions générales de vente](https://eidel.app/cgv)
+- [Conditions d'utilisation](https://eidel.app/conditions)
+- [Notice de confidentialité](https://eidel.app/confidentialite)
+- [Mentions légales](https://www.eidel.app/mentions-legales.html)
+
+## Réseaux sociaux
+
+- Instagram : https://www.instagram.com/eidel.app
+- Facebook : https://www.facebook.com/profile.php?id=61596694468793
