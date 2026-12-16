@@ -1,6 +1,6 @@
 # Eidel
 
-> Eidel est une application française de suivi de bébé, à partager entre parents, nounou et grands-parents. On y note en un geste les tétées, biberons, repas, sommeil, couches, médicaments, la croissance et les premières fois ; tout le monde voit le même carnet en direct. Application web (navigateur du téléphone, installable sur l'écran d'accueil, fonctionne sans réseau), sans publicité, données de suivi hébergées en France.
+> Eidel est une application française de suivi bébé, à partager entre parents, nounou et grands-parents. On y note en un geste les tétées, biberons, repas, sommeil, couches, médicaments, la croissance et les premières fois ; tout le monde voit le même carnet en direct. Application web (navigateur du téléphone, installable sur l'écran d'accueil, fonctionne sans réseau), sans publicité, données de suivi hébergées en France.
 
 Eidel est éditée en France par Norman Sabbah, entrepreneur individuel. Site : https://www.eidel.app — application : https://eidel.app — contact : contact@eidel.app.
 
@@ -13,7 +13,7 @@ Eidel est éditée en France par Norman Sabbah, entrepreneur individuel. Site : 
 - Partage en famille : rôles Parent et Aidant (nounou, grands-parents) qui notent ; proches en lecture seule, sans limite ; tous les enfants de la famille.
 - Premières fois : premier sourire, premiers pas… avec photo ou vidéo, sur une fresque, sans comparaison ni âge « normal ».
 - Tendances, croissance (courbes de l'OMS), rappels, synthèse à montrer au pédiatre.
-- Import de l'historique depuis certaines autres applications de suivi de bébé (fonction en bêta).
+- Import de l'historique depuis certaines autres applications de suivi bébé (fonction en bêta).
 
 ## Formules et prix
 
