@@ -166,8 +166,9 @@ nav .pill{padding:12px 20px;font-size:15px}
 .voice{background:var(--night);color:#F6E9EE}
 .voice .wrap{display:grid;grid-template-columns:1.3fr .7fr;gap:clamp(32px,6vw,80px);align-items:center}
 .voice .kicker{color:var(--peach)}
-.voice h2{font-size:clamp(32px,4.8vw,64px);color:var(--cream);margin-top:22px}
-.voice h2 span{color:var(--peach)}
+.voice h2{font-size:clamp(26px,3vw,38px);color:var(--cream);margin-top:14px}
+.voice .quote{font:inherit;font-family:var(--f-display);font-weight:600;line-height:1.05;font-size:clamp(32px,4.8vw,64px);color:var(--cream);margin-top:22px}
+.voice .quote span{color:var(--peach)}
 .voice .hand{font-size:clamp(32px,3.8vw,50px);color:var(--rose);transform:rotate(-2deg);transform-origin:left;margin-top:26px}
 .voice .sub{margin-top:24px;font-size:19px;color:#D9C4CF;max-width:46ch}
 .voice .ph{position:relative;max-width:300px;justify-self:center}
@@ -177,6 +178,8 @@ nav .pill{padding:12px 20px;font-size:15px}
 
 /* Tribu */
 .tribe h2{text-align:center}
+.sous{font-size:clamp(28px,3vw,40px);color:var(--coral);transform:rotate(-2deg);margin-top:14px}
+.tribe .sous{text-align:center}
 .tribe-grid{display:grid;grid-template-columns:1fr minmax(0,300px) 1fr;gap:clamp(20px,4vw,56px);align-items:center;margin-top:clamp(40px,6vw,64px)}
 .side{display:grid;gap:24px}
 .who{border-radius:28px;padding:24px 28px;display:grid;gap:2px}
@@ -364,7 +367,7 @@ footer a{text-decoration:none} footer a:hover{color:var(--plum);text-decoration:
   <div class="wrap">
     <div>
       <p class="kicker">En vidéo</p>
-      <h2 class="h2" style="margin-top:14px">Découvrez Eidel en 2 minutes.</h2>
+      <h2 class="h2" style="margin-top:14px">Découvrez l'application Eidel en 2 minutes.</h2>
       <p class="sub">Tétées, biberons, sommeil, couches : regardez comment toute la famille suit le quotidien de bébé au même endroit.</p>
     </div>
     <div class="player">
@@ -428,7 +431,8 @@ footer a{text-decoration:none} footer a:hover{color:var(--plum);text-decoration:
   <div class="wrap">
     <div>
       <p class="kicker">Les mains prises ?</p>
-      <h2>« Elle a bu<br><span>120 ml</span> »</h2>
+      <h2>Noter une tétée ou un biberon à la voix</h2>
+      <p class="quote">« Elle a bu<br><span>120 ml</span> »</p>
       <p class="hand">C'est noté, et bébé reste au creux de vos bras.</p>
       <p class="sub">Dites une phrase comme vous parlez, par exemple « pipi et caca à 14 h 30 ». Vous vérifiez avant d'enregistrer.</p>
     </div>
@@ -441,8 +445,8 @@ footer a{text-decoration:none} footer a:hover{color:var(--plum);text-decoration:
   <div class="wrap">
     <div>
       <p class="kicker">Le Chat</p>
-      <h2 class="h2">Écrivez-lui comme à un proche.</h2>
-      <p class="hand">Il note. Il répond.</p>
+      <h2 class="h2">Un chat pour noter et retrouver tout son suivi</h2>
+      <p class="hand">Écrivez-lui comme à un proche.</p>
       <p class="sub">Tapez ou dictez une phrase pour noter, corriger ou annuler. Posez aussi vos questions : Eidel répond avec ce que vous avez déjà noté. Vous vérifiez toujours avant d'enregistrer.</p>
       <ul aria-label="Exemples de questions"><li>« À quelle heure la dernière tétée ? »</li><li>« Qui a donné le biberon ? »</li><li>« Et hier ? »</li></ul>
     </div>
@@ -461,7 +465,7 @@ footer a{text-decoration:none} footer a:hover{color:var(--plum);text-decoration:
   <div class="wrap">
     <div>
       <p class="kicker">Planning du jour</p>
-      <h2 class="h2">Le rythme de bébé, d'un coup d'œil.</h2>
+      <h2 class="h2">Siestes et coucher : le rythme de bébé d'un coup d'œil</h2>
       <p class="hand">Éveillé depuis 1 h 20.</p>
       <p class="sub">Eidel suit son temps d'éveil et affiche la sieste probable et le coucher habituel, d'après ses propres journées. Vous choisissez un coucher visé, un rappel vous prévient.</p>
       <p class="mention">Des repères tirés de ses habitudes, pas des conseils médicaux.</p>
@@ -478,7 +482,8 @@ footer a{text-decoration:none} footer a:hover{color:var(--plum);text-decoration:
 
 <section class="band tribe" id="tribu">
   <div class="wrap">
-    <h2 class="h2">Toute la tribu, sur le même carnet.</h2>
+    <h2 class="h2">Un carnet de suivi bébé partagé avec toute la famille</h2>
+    <p class="hand sous">Toute la tribu, sur le même carnet.</p>
     <div class="tribe-grid">
       <div class="side">
         <div class="who a"><h3>Vous</h3><p>Parent</p></div>
@@ -496,8 +501,8 @@ footer a{text-decoration:none} footer a:hover{color:var(--plum);text-decoration:
 <section class="band moments" id="premieres-fois">
   <div class="wrap">
     <p class="kicker">Premières fois</p>
-    <h2 class="h2">Son premier sourire. Ses premiers pas.</h2>
-    <p class="hand">Ces moments-là, on veut s'en souvenir.</p>
+    <h2 class="h2">Ses premières fois, en photos et en vidéos</h2>
+    <p class="hand">Son premier sourire. Ses premiers pas.</p>
     <p class="sub">Notez ses premières fois avec une photo ou une vidéo. Eidel les range sur une fresque qui grandit avec lui, sans comparaison ni âge « normal ».</p>
     <div class="frise" aria-label="Exemple de fresque des premières fois">
       <figure class="polar" style="margin:0"><div class="pic a"><svg viewBox="-44 -52 88 88" aria-hidden="true"><path d="M0 -36C-14 -50-40 -46-40 -22C-40 2-14 18 0 32C14 18 40 2 40 -22C40 -46 14 -50 0 -36Z" fill="#FFFBF9"/></svg></div><b>Premier sourire</b><span>14 mars</span></figure>
@@ -524,7 +529,8 @@ footer a{text-decoration:none} footer a:hover{color:var(--plum);text-decoration:
 <section class="band" id="formules">
   <div class="wrap">
     <p class="kicker">Les formules</p>
-    <h2 class="h2" style="margin-top:14px">Essayez 7 jours. Gratuitement.</h2>
+    <h2 class="h2" style="margin-top:14px">Les formules : 7 jours d'essai gratuit</h2>
+    <p class="hand sous">Essayez 7 jours. Gratuitement.</p>
     <div class="plans">
       <article class="plan p1">
         <p class="name">Individuelle</p>
@@ -561,7 +567,8 @@ footer a{text-decoration:none} footer a:hover{color:var(--plum);text-decoration:
 <section class="band faq-band" id="faq">
   <div class="wrap">
     <p class="kicker">Questions</p>
-    <h2 class="h2" style="margin-top:14px">Vous vous demandez peut-être…</h2>
+    <h2 class="h2" style="margin-top:14px">Questions fréquentes sur Eidel</h2>
+    <p class="hand sous">Vous vous demandez peut-être…</p>
     <div class="faq">
       <details>
         <summary>Comment créer un compte ?</summary>
