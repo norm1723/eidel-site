@@ -32,6 +32,7 @@ Eidel est un carnet de suivi, pas un dispositif médical : elle ne donne ni diag
 - [Créer un compte](https://eidel.app/inscription)
 - [Blog](https://www.eidel.app/blog/)
 - [Eidel est ouverte (14 décembre 2026)](https://www.eidel.app/blog/eidel-est-ouverte/)
+- [Carnet papier, tableur ou application : comment choisir son suivi bébé](https://www.eidel.app/blog/carnet-tableur-ou-application-suivi-bebe/)
 - [Conditions générales de vente](https://eidel.app/cgv)
 - [Conditions d'utilisation](https://eidel.app/conditions)
 - [Notice de confidentialité](https://eidel.app/confidentialite)
