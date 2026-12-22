@@ -1,0 +1,8 @@
+{"collectedAt":"2026-12-22T12:54:30Z","periodStart":"2026-12-15","periodEnd":"2026-12-22","total":17,
+"daily":[{"day":"2026-12-15","visits":2},{"day":"2026-12-16","visits":10},{"day":"2026-12-17","visits":1},{"day":"2026-12-18","visits":1},{"day":"2026-12-19","visits":0},{"day":"2026-12-20","visits":0},{"day":"2026-12-21","visits":2},{"day":"2026-12-22","visits":0}],
+"pages":[{"name":"/","title":"Accueil","visits":16},{"name":"/mentions-legales.html","title":"Mentions légales","visits":1}],
+"referrers":[{"name":"(inconnu)","visits":12},{"name":"Google","visits":3},{"name":"www.facebook.com","visits":1}],
+"browsers":[{"name":"Safari","visits":14},{"name":"Firefox","visits":2},{"name":"Chrome","visits":1}],
+"systems":[{"name":"iOS","visits":13},{"name":"Windows","visits":3},{"name":"macOS","visits":1}],
+"countries":[{"name":"France","visits":16},{"name":"États-Unis","visits":1}],
+"sizes":[{"name":"Téléphone","visits":11},{"name":"Tablette","visits":2},{"name":"Ordinateur","visits":4}]}
